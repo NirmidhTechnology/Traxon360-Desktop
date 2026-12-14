@@ -2,6 +2,11 @@
 
 All notable releases of **Traxon360 for Windows** are documented in this file.
 
+## [1.0.4] — 2026-12-14
+
+### Improved
+- **Redesigned Settings & Local Backup Page:** Balanced 4-tile top summary strip (`Connected Server`, `Synced Records`, `Encrypted Cache`, `Last Synced`), equal-height two-column cards, icon-badged headers, styled folder path bar, sleek toggle switch for **Auto-update Excel on every Sync**, clean key-value vault/update rows, and a symmetrical `4×2` **Backup Folder Structure** grid with zero orphan tiles.
+
 ## [1.0.3] — 2026-12-14
 
 ### Added
