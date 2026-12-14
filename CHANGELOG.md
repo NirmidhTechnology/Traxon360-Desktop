@@ -2,6 +2,11 @@
 
 All notable releases of **Traxon360 for Windows** are documented in this file.
 
+## [1.0.5] — 2026-12-14
+
+### Improved
+- **Clean Production Branding:** Removed internal API hostnames and `PRODUCTION` badges from customer-facing Production title bar, Sign-In screen, Settings, and recovery banners (while keeping `STAGING` / `LOCAL` badges visible for testing).
+
 ## [1.0.4] — 2026-12-14
 
 ### Improved

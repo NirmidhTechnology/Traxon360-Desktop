@@ -23,8 +23,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.4.exe">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20Traxon360%20for%20Windows%20(v1.0.4%20%C2%B7%20.exe)-2f6bff?style=for-the-badge&logo=windows&logoColor=white" alt="Download Traxon360 for Windows (.exe)" height="44" />
+  <a href="https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.5.exe">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20Traxon360%20for%20Windows%20(v1.0.5%20%C2%B7%20.exe)-2f6bff?style=for-the-badge&logo=windows&logoColor=white" alt="Download Traxon360 for Windows (.exe)" height="44" />
   </a>
   &nbsp;
   <a href="https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest">
@@ -42,13 +42,13 @@
   <a href="./SECURITY.md">Security</a>
 </p>
 
-### Direct Downloads (`v1.0.4`)
+### Direct Downloads (`v1.0.5`)
 
 | File | Description | Download |
 | :--- | :--- | :--- |
-| **`Traxon360-Setup-1.0.4.exe`** | Windows 10/11 (`x64`) Setup Wizard (122.7 MB) | [Download Installer (.exe)](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.4.exe) |
+| **`Traxon360-Setup-1.0.5.exe`** | Windows 10/11 (`x64`) Setup Wizard (122.7 MB) | [Download Installer (.exe)](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.5.exe) |
 | **`latest.yml`** | Auto-updater manifest &amp; SHA-512 verification | [View latest.yml](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/latest.yml) |
-| **`Traxon360-Setup-1.0.4.exe.blockmap`** | Delta update blockmap for fast incremental upgrades | [Download Blockmap](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.4.exe.blockmap) |
+| **`Traxon360-Setup-1.0.5.exe.blockmap`** | Delta update blockmap for fast incremental upgrades | [Download Blockmap](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.5.exe.blockmap) |
 
 ---
 
@@ -107,7 +107,7 @@
 
 ## Quick Start
 
-1. Download the latest installer from the [Releases page](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest) (`Traxon360-Setup-1.0.4.exe`).
+1. Download the latest installer from the [Releases page](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest) (`Traxon360-Setup-1.0.5.exe`).
 2. Run the setup wizard and install for your Windows user profile (no Administrator rights required).
 3. Sign in with your Traxon360 company Web credentials (`Owner`, `Admin`, `Manager`, `Accountant`, `Dispatcher`, or `Viewer`).
 4. Go to **Settings & Backup Dir** to pick a local backup folder and click **Sync & Download All**.
