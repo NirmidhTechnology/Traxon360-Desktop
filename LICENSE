@@ -1,0 +1,55 @@
+TRAXON360 FOR WINDOWS — END-USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 Nirmidh Technology. All Rights Reserved.
+
+IMPORTANT — READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
+
+This End-User License Agreement ("EULA") is a legal agreement between you (an
+authorized customer or user acting on behalf of a subscribing organization,
+"Customer") and Nirmidh Technology ("Company") for Traxon360 for Windows,
+including any associated desktop installers, update packages, documentation, and
+digital media ("Software").
+
+1. SCOPE & PERMITTED USE
+   Traxon360 for Windows is licensed solely to Traxon360 customers whose active
+   or previously active company configuration includes the Windows Backup add-on.
+   Subject to this EULA, Nirmidh Technology grants Customer a limited,
+   non-exclusive, non-transferable, revocable license to install and run the
+   Software on Customer-controlled Windows PCs exclusively for reading, browsing,
+   and exporting Customer's own synced Traxon360 business backup data.
+
+2. READ-ONLY LOCAL COPY & POST-SUBSCRIPTION ACCESS
+   a) Synced data reflects the Customer's cloud workspace as of the latest
+      completed sync timestamp ("backup as of").
+   b) All creation, modification, or deletion of operational records must be
+      performed on the Traxon360 web application or authorized mobile apps.
+   c) If Customer's subscription or Windows Backup entitlement becomes inactive,
+      automated background syncing pauses, while historical data already synced
+      and encrypted on the local Windows PC remains readable and exportable up
+      to the last completed sync.
+
+3. SECURITY & ACCOUNT RESPONSIBILITY
+   Local vault files are encrypted using Windows user-scoped data protection
+   (DPAPI) and AES-256-GCM, and locked with the user's Traxon360 credentials.
+   Customer is responsible for maintaining physical security of client PCs,
+   Windows user accounts, and Traxon360 passwords. Customer may erase the local
+   vault at any time from Account -> Remove backup from this PC.
+
+4. PROPRIETARY RIGHTS & RESTRICTIONS
+   The Software is proprietary to Nirmidh Technology and protected by copyright
+   and intellectual property laws. Customer shall NOT:
+   - Copy, decompile, disassemble, decrypt, or reverse-engineer the Software;
+   - Bypass, tamper with, or strip signature checks, encryption, or read-only
+     enforcement;
+   - Redistribute, sublicense, rent, lease, or publish the Software outside
+     authorized Customer machines.
+
+5. NO WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, NIRMIDH TECHNOLOGY SHALL NOT
+   BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, OR
+   FOR DECISIONS MADE ON OUTDATED LOCAL COPIES OF DATA.
+
+6. GOVERNING TERMS & CONTACT
+   Use of Traxon360 cloud synchronization services remains governed by Customer's
+   Traxon360 Master Subscription Agreement with Nirmidh Technology.
+   Questions or licensing inquiries: https://github.com/NirmidhTechnology/Traxon360-Desktop/issues
