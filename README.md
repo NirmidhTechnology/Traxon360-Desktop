@@ -24,9 +24,15 @@
 
 <p align="center">
   <a href="https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.1.exe">
-    <strong>⬇ Download Traxon360 Installer (.exe)</strong>
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20Traxon360%20for%20Windows%20(v1.0.1%20%C2%B7%20.exe)-2f6bff?style=for-the-badge&logo=windows&logoColor=white" alt="Download Traxon360 for Windows (.exe)" height="44" />
   </a>
-  &nbsp;·&nbsp;
+  &nbsp;
+  <a href="https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest">
+    <img src="https://img.shields.io/badge/All%20Releases%20%26%20Checksums-1e293b?style=for-the-badge" alt="All Releases" height="44" />
+  </a>
+</p>
+
+<p align="center">
   <a href="./docs/INSTALLATION.md">Installation Guide</a>
   &nbsp;·&nbsp;
   <a href="./docs/UPDATING.md">Auto-Update Guide</a>
@@ -35,6 +41,14 @@
   &nbsp;·&nbsp;
   <a href="./SECURITY.md">Security</a>
 </p>
+
+### Direct Downloads (`v1.0.1`)
+
+| File | Description | Download |
+| :--- | :--- | :--- |
+| **`Traxon360-Setup-1.0.1.exe`** | Windows 10/11 (`x64`) Setup Wizard (122.7 MB) | [Download Installer (.exe)](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.1.exe) |
+| **`latest.yml`** | Auto-updater manifest &amp; SHA-512 verification | [View latest.yml](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/latest.yml) |
+| **`Traxon360-Setup-1.0.1.exe.blockmap`** | Delta update blockmap for fast incremental upgrades | [Download Blockmap](https://github.com/NirmidhTechnology/Traxon360-Desktop/releases/latest/download/Traxon360-Setup-1.0.1.exe.blockmap) |
 
 ---
 
