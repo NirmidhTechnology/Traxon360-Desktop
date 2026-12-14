@@ -2,6 +2,19 @@
 
 All notable releases of **Traxon360 for Windows** are documented in this file.
 
+## [1.0.3] — 2026-12-14
+
+### Added
+- **Environment Visibility:** Live **Production** / **Staging** / **Local** pill in the custom title bar, Sign-In footer, and **Settings → Local Vault, Sync & Updates** so you always know which server dashboard you are viewing.
+- **Manual Check for Updates Feedback:** Dedicated **Check for updates** button in Settings shows live progress and opens the update dialog immediately when a new build is available.
+
+### Fixed
+- **Expired Session & Cross-Server Vault Recovery:** Replaced the stuck red tamper / silent `Restore` loop with a clear recovery banner (`Sign in to Production/Staging` + `Clear local copy`) whenever cached data came from another server or expired session.
+- **Clean Release Notes Rendering:** Decodes HTML entities (`&amp;`, etc.) and renders concise bullet points instead of truncated raw text.
+
+### Improved
+- **Redesigned Update Popup:** Crisp left-aligned dialog with version transition badge (`vCurrent → vNext`), bulleted **What's new** card, smooth download progress, and clean dark/light theme support.
+
 ## [1.0.2] — 2026-12-14
 
 ### Fixed
