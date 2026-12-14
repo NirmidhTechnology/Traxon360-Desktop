@@ -2,6 +2,16 @@
 
 All notable releases of **Traxon360 for Windows** are documented in this file.
 
+## [1.0.2] — 2026-12-14
+
+### Fixed
+- **Automatic Vault Restore on Signature/Key Change:** Re-downloads any local table whose signature verification failed instead of hiding sidebar modules or staying stuck on `0 synced records`.
+- **Progress Strip Icon Sizing:** Fixed oversized checkmark SVG rendering inside the top sync status strip (`16×16`).
+
+### Improved
+- **Clean Sidebar & Unified Settings:** Consolidated **Local Save Directory**, **Sync & Download All Now**, **Local Vault Stats**, **Check for updates**, and **Clear local copy** cleanly inside the bottom-left **Settings (`⚙`)** screen so the main sidebar stays focused exclusively on Dashboard and company modules.
+- **Faster Live Polling:** Desktop config & update checks refresh every 5 minutes and on window focus (1-minute throttle).
+
 ## [1.0.1] — 2026-12-14
 
 ### Added
