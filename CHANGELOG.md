@@ -2,6 +2,12 @@
 
 All notable releases of **Traxon360 for Windows** are documented in this file.
 
+## [1.0.6] — 2026-12-14
+
+### Fixed
+- **Driver & Trip Label Resolution:** Shows readable driver/employee names (`Name (Code)`), Trip labels (`Vehicle · Route · Date`), and Trip Order titles (`Route · Date`) instead of raw database IDs (`cmx...`) or bare codes (`E111`).
+- **Enum Casing & Payroll Table Columns:** Formatted `PAID`, `OPEN`, `ASSIGNED`, `GOOGLE`, etc. into clean Title/sentence case while keeping acronyms uppercase, added `Payment Status` to Weekly & Monthly Payroll tables, and suppressed duplicate `*UserId` rows on detail views.
+
 ## [1.0.5] — 2026-12-14
 
 ### Improved
