@@ -2,6 +2,14 @@
 
 All notable releases of **Traxon360 for Windows** are documented in this file.
 
+## [1.0.7] — 2026-12-15
+
+### Fixed & Improved
+- **Clean Excel Exports (No Internal Record IDs):** Removed `Record id` from all `.xlsx` and `.csv` exports, placed natural IDs (`Employee ID`, `Vehicle`, `Invoice No.`) first, removed duplicate user ID columns, and fixed trailing dots on integer numbers (`0` instead of `0.`).
+- **Alert Badges & Status Colors:** Color-coded Alert `Severity` badges (Critical red, Warning amber) and semantic `Open` / `Resolved` status pills, plus Title-Cased `entityType`.
+- **Clickable Attendance Names & Hover Fix:** Clicking any employee name in Attendance Weekly or Daily view opens their profile; darkened hover highlight fixed so rows stay readable.
+- **Document Preview & Child Bill Attachments:** Added Web-style printable Document Sheets on Invoices, Payment Receipts, Payment Vouchers, Purchases, and Expenses, plus attachments from child Payment Request Bills and Document Renewals.
+
 ## [1.0.6] — 2026-12-14
 
 ### Fixed
